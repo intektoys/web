@@ -1,0 +1,23 @@
+{
+  "name": "intektoys-forms",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "www.intektoys.com/*", "zone_name": "intektoys.com" },
+    { "pattern": "intektoys.com/*", "zone_name": "intektoys.com" }
+  ],
+  "vars": {
+    "SITE_HOSTS": "www.intektoys.com,intektoys.com",
+    "MAIL_FROM": "administrador@intektoys.com",
+    "RECAPTCHA_MIN_SCORE": "0.5"
+  },
+  "send_email": [{
+    "name": "EMAIL",
+    "allowed_destination_addresses": [
+      "website.clientes.int@intektoys.com", "website.clientes.ar@intektoys.com", "website.clientes.cl@intektoys.com",
+      "website.rrrhh.int@intektoys.com", "website.rrrhh.ar@intektoys.com", "website.rrrhh.cl@intektoys.com",
+      "website.comercializar.int@intektoys.com", "website.comercializar.ar@intektoys.com", "website.comercializar.cl@intektoys.com"
+    ]
+  }]
+}
